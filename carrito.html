@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carrito</title>
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/fontawesome.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="bg-white text-dark">
+
+
+  <!-- Logo y encabezado -->
+ <header class="text-center py-4" style="background-color: #000000;">
+  <img src="img/iPortada.png" alt="Logo Inkō Styles" class="img1">
+  <h1 class="mt-2 brand-title">INKŌ STYLES</h1>
+</header>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-md custom-navbar position-relative">
+  <div class="container justify-content-center">
+    
+    <!-- Menú principal centrado -->
+    <ul class="navbar-nav">
+      <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="camisetasDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Camisetas básicas
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="camisetasDropdown">
+            <li><a class="dropdown-item" href="camisetas_lisas.html">Camisetas lisas</a></li>
+            <li><a class="dropdown-item" href="camisetas-polo.html">Camisetas tipo polo</a></li>
+          </ul>
+        </li>
+      <li class="nav-item"><a class="nav-link" href="disenos.html">Diseños</a></li>
+      <li class="nav-item"><a class="nav-link" href="inspiracion.html">Inspiración</a></li>
+      <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+    </ul>
+
+    <!-- Botón del carrito totalmente a la derecha -->
+    <ul class="navbar-nav position-absolute end-0 me-3">
+      <li class="nav-item">
+        <a class="nav-link" href="carrito.html">
+          <i class="fas fa-shopping-cart"></i> Carrito
+          <span id="carrito-contador" class="contador">0</span>
+        </a>
+      </li>
+    </ul>
+
+  </div>
+</nav>
+<div class="text-end">
+  <button id="vaciarCarrito" class="btn_vaciar">
+    Vaciar carrito
+  </button>
+</div>
+
+<div class="container py-5">
+  <h2 class="fw-bold mb-4">Tu carrito</h2>
+  <div id="carrito-contenedor"></div>
+</div>
+
+<script src="js/script_carrito.js"></script>
+<script src="js/script_detectar_seccion_web.js"></script>
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
